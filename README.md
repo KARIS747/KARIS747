@@ -1,6 +1,6 @@
 # Salut, moi c'est Karis 
 
-Étudiant en L2 Informatique à l'Université de Yaoundé 1  
+Étudiant en L3 Informatique à l'Université de Yaoundé 1  
 Cameroun | Open to remote opportunities  
 Je construis des projets tech concrets en parallèle de mes études
 
